@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A beautiful and modern Todo application built with Vanilla JavaScript and CSS">
+    <title>Modern Tasks</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (Lighter modern icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dynamic-background">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <main class="app-container">
+        <header class="app-header">
+            <h1>Stay Organized</h1>
+            <p>Your tasks, beautifully managed.</p>
+        </header>
+
+        <form id="addForm" class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off" />
+                <button type="submit" id="addBtn" aria-label="Add new task">
+                    <i class="ph ph-plus-circle"></i>
+                </button>
+            </div>
+        </form>
+
+        <section class="filters-section">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </section>
+
+        <section class="tasks-section">
+            <ul id="taskList" class="task-list">
+                <!-- Tasks will be injected here dynamically -->
+            </ul>
+        </section>
+
+        <footer class="app-footer">
+            <span id="taskCount">0 items left</span>
+            <button id="clearCompletedBtn" class="clear-btn">Clear Completed</button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
